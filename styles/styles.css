@@ -489,4 +489,8 @@ footer {
         width: 200px;
         height: 200px;
     }
+    .nav-paginas{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
 }
